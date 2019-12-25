@@ -1,4 +1,4 @@
-Welcome to the ETL_Tableau_Kiva wiki!
+# Details about the Project
 [[https://github.com/Ritika92/ETL_Tableau_Kiva/blob/master/images/1.jpg]]
 [[https://github.com/Ritika92/ETL_Tableau_Kiva/blob/master/images/2.jpg]]
 [[https://github.com/Ritika92/ETL_Tableau_Kiva/blob/master/images/3.jpg]]
